@@ -1,18 +1,14 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Sentiment triage service with priority and praise buckets
+- Saved replies: team templates, variable substitution, usage tracking model
+- Automation API endpoints (triage preview, template render)
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-06-09
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: unified inbox, publisher, scheduling, teams, analytics
