@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-19
+
+- fix: triage handles empty text safely
+
 ## 2026-04-12
 
 - feat: outage acknowledgement template
