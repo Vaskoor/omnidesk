@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-26
+
+- feat: usage count model field for replies
+
 ## 2026-04-19
 
 - fix: triage handles empty text safely
