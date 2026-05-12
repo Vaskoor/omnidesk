@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-12
+
+- docs: README backend section
+
 ## 2026-05-04
 
 - fix: render treats zero as a defined variable
